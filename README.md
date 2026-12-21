@@ -2,39 +2,32 @@
 
 **English** · [简体中文](README.zh.md)
 
-I'm pursuing a master's degree in Artificial Intelligence at Nanyang Technological University. I earned my bachelor's degree in Data Science and Big Data Technology from The Chinese University of Hong Kong, Shenzhen. My main focus is **building AI agents**.
+I'm pursuing a master's degree in artificial intelligence at Nanyang Technological University. I earned my bachelor's degree from The Chinese University of Hong Kong, Shenzhen. I focus on **building AI agents**, especially on improving the reliability of multi-agent workflows and evaluating retrieval-augmented generation (RAG) systems.
+
+[LinkedIn](https://www.linkedin.com/in/jingshuai-qian-b8b82b450) · [Email](mailto:jingshuaiqian@outlook.com)
 
 ## Projects
 
 ### Curia: A multi-agent investment decision system
 
-During my internship at the Yangtze Delta Region Institute of Tsinghua University, Zhejiang, I independently built a five-stage LangGraph workflow to generate and explain trade recommendations for China's A-share market. To catch missing scores or explanations, I checked each batch against the input list and added retries, batch splitting, and rule-based fallbacks.
-
-In a backtest spanning 76 decision days, the two agents completed **15,097 of 15,110 individual stock analyses (99.91%)**. Rules covered the remaining 13. Retrying and splitting batches increased model calls by about 32% compared with one call per batch.
+I independently built a five-stage multi-agent workflow with LangGraph. With output validation, retries, and batch splitting, the agents completed 15,097 of 15,110 individual stock analyses (**99.91%**) in a backtest.
 
 *I can’t share the repository link under my internship NDA.*
 
 ### PaperGap: Question answering and evidence retrieval for research papers
 
-For this team project, I built the retrieval corpus and evaluated chunking strategies. I split 1,584 QASPER papers into 28,617 passages, keeping each within a single section and assigning stable IDs so readers could trace citations to the original text.
-
-I compared chunking strategies on the same 200 questions to balance evidence coverage against context length. With our chosen strategy, the top five passages retrieved by BM25 contained **all annotated evidence for 125 of 200 questions (62.5%)**.
+I built the retrieval corpus from research papers and evaluated chunking strategies. For **62.5%** of the 200 test questions, the top 5 passages retrieved by BM25 contained all the annotated evidence.
 
 [PaperGap on GitHub](https://github.com/CodeByVish/papergap-rag)
 
 ## Skills
 
-- **AI agent development**: Python, LangGraph, model APIs, Pydantic, retries, checkpoint recovery, retrieval-augmented generation (RAG)
-- **Data processing and model training**: SQL, NumPy, pandas, PyTorch
-- **AI-assisted development**: Codex, DeepSeek Harness, Pi, cross-platform Agent Skills
-- **Version control and collaboration**: Git, GitHub
+- **AI agent development**: Python, LangGraph, Pydantic, RAG, retries, checkpoint recovery
+- **Data and modeling**: SQL, NumPy, pandas, PyTorch
+- **AI-assisted development**: Codex, DeepSeek Harness, Pi, Agent Skills
 
-## Blog
+## Technical Writing
 
 The [Python AI Lab](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/README.md) series uses runnable examples to teach Python techniques for building AI applications.
 
 - [Pydantic: turning an LLM's string response into a dependable object](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/pydantic_structured_output/notes.md)
-
-## Contact me
-
-[LinkedIn](https://www.linkedin.com/in/jingshuai-qian-b8b82b450) · [jingshuaiqian@outlook.com](mailto:jingshuaiqian@outlook.com)
