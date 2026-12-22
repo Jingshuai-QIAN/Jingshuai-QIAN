@@ -30,4 +30,5 @@ I built the retrieval corpus from research papers and evaluated chunking strateg
 
 The [Python AI Lab](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/README.md) series uses runnable examples to teach Python techniques for building AI applications.
 
+- [TypedDict and Annotated: writing declarations for dictionaries and types](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/typeddict_annotated_state/notes.md)
 - [Pydantic: turning an LLM's string response into a dependable object](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/pydantic_structured_output/notes.md)
