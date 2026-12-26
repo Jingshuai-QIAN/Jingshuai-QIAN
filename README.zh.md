@@ -28,11 +28,15 @@
 
 ## 技术写作
 
-[GitHub 上的 License 怎么看，怎么选？](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-24-github-licenses/README.zh.md)
+### 系列文章
 
-[Python AI Lab](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/README.zh.md) 系列用可运行的示例介绍 AI 应用开发所需的 Python 技巧。
+[**Python AI Lab**](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/README.zh.md) 用可运行的示例介绍 AI 应用开发所需的 Python 技巧。
 
 - [TypedDict 与 Annotated：给字典和类型写声明](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/typeddict_annotated_state/notes.zh.md)
 - [Pydantic：把 LLM 的字符串响应变成可靠对象](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/pydantic_structured_output/notes.zh.md)
+
+### 独立文章
+
+- [GitHub 上的 License 怎么看，怎么选？](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-24-github-licenses/README.zh.md)
 
 [查看全部文章](https://github.com/Jingshuai-QIAN/blog/blob/main/README.zh.md)

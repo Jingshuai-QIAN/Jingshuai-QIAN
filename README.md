@@ -28,11 +28,15 @@ I built the retrieval corpus from research papers and evaluated chunking strateg
 
 ## Technical Writing
 
-[How to read and choose a license on GitHub](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-24-github-licenses/README.md)
+### Article Series
 
-The [Python AI Lab](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/README.md) series uses runnable examples to teach Python techniques for building AI applications.
+[**Python AI Lab**](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/README.md) uses runnable examples to teach Python techniques for building AI applications.
 
 - [TypedDict and Annotated: writing declarations for dictionaries and types](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/typeddict_annotated_state/notes.md)
 - [Pydantic: turning an LLM's string response into a dependable object](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/pydantic_structured_output/notes.md)
+
+### Standalone Articles
+
+- [How to read and choose a license on GitHub](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-24-github-licenses/README.md)
 
 [Explore all articles](https://github.com/Jingshuai-QIAN/blog)
