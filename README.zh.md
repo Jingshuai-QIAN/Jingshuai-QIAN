@@ -28,6 +28,8 @@
 
 ## 技术写作
 
+[GitHub 上的 License 怎么看，怎么选？](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-24-github-licenses/README.zh.md)
+
 [Python AI Lab](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/README.zh.md) 系列用可运行的示例介绍 AI 应用开发所需的 Python 技巧。
 
 - [TypedDict 与 Annotated：给字典和类型写声明](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/typeddict_annotated_state/notes.zh.md)

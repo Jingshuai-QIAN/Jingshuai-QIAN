@@ -28,6 +28,8 @@ I built the retrieval corpus from research papers and evaluated chunking strateg
 
 ## Technical Writing
 
+[How to read and choose a license on GitHub](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-24-github-licenses/README.md)
+
 The [Python AI Lab](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/README.md) series uses runnable examples to teach Python techniques for building AI applications.
 
 - [TypedDict and Annotated: writing declarations for dictionaries and types](https://github.com/Jingshuai-QIAN/python-ai-lab/blob/main/types_and_data/typeddict_annotated_state/notes.md)
