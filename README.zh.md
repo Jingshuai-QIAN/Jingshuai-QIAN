@@ -37,6 +37,7 @@
 
 ### 独立文章
 
+- [什么时候值得用 Agent？怎么知道它真的更好？](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-27-when-to-use-an-agent/README.zh.md)
 - [GitHub 上的 License 怎么看，怎么选？](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-24-github-licenses/README.zh.md)
 
 [查看全部文章](https://github.com/Jingshuai-QIAN/blog/blob/main/README.zh.md)

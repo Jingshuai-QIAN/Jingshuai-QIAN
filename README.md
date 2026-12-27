@@ -37,6 +37,7 @@ I built the retrieval corpus from research papers and evaluated chunking strateg
 
 ### Standalone Articles
 
+- [When is an AI agent worth using, and how can you tell if it’s better?](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-27-when-to-use-an-agent/README.md)
 - [How to read and choose a license on GitHub](https://github.com/Jingshuai-QIAN/blog/blob/main/posts/2026-12-24-github-licenses/README.md)
 
 [Explore all articles](https://github.com/Jingshuai-QIAN/blog)
